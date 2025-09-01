@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Ali</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+
+body {
+    background: linear-gradient(135deg, #0c0c21 0%, #1a1a40 50%, #2d2b55 100%);
+    color:#fff;
+    padding:20px;
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
+}
+
+.container { 
+    max-width:1000px; 
+    margin:0 auto; 
+    padding:20px; 
+}
+
+header {
+    text-align:center;
+    margin-bottom:30px;
+    padding:30px 20px;
+    background: rgba(18, 18, 38, 0.7);
+    border-radius:15px;
+    box-shadow: 0 8px 32px rgba(101, 72, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+    font-size:2.5rem;
+    background: linear-gradient(45deg, #cdaa7d, #f9e6c2, #d6b78b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.contact-box {
+    background: rgba(22, 22, 48, 0.8);
+    padding:30px;
+    border-radius:15px;
+    box-shadow: 0 8px 32px rgba(101, 72, 255, 0.2);
+    margin-bottom:30px;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #cdaa7d, #9b7a50, #cdaa7d);
+}
+
+.contact-box h2 { 
+    text-align:center; 
+    margin-bottom:25px; 
+    color: #e0c9a6; 
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.contact-item { 
+    display:flex; 
+    align-items:center; 
+    gap:15px; 
+    margin-bottom:15px; 
+    color:#fff; 
+    font-weight:bold; 
+    padding: 12px 15px;
+    border-radius: 8px;
+    background: rgba(40, 40, 72, 0.4);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contact-item:hover {
+    background: rgba(60, 60, 100, 0.6);
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(101, 72, 255, 0.3);
+    border-color: rgba(205, 170, 125, 0.3);
+}
+
+.contact-item i {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(205, 170, 125, 0.1);
+    border-radius: 50%;
+    font-size: 1.2rem;
+    color: #cdaa7d;
+    border: 1px solid rgba(205, 170, 125, 0.2);
+}
+
+.contact-item a { 
+    color:#f0e6d2; 
+    text-decoration:none; 
+    transition:color 0.3s;
+    flex: 1;
+}
+.contact-item a:hover { 
+    color:#cdaa7d; 
+}
+
+footer {
+    text-align:center;
+    margin-top:40px;
+    padding:20px;
+    background: rgba(22, 22, 48, 0.7);
+    border-radius:15px;
+    box-shadow: 0 8px 32px rgba(101, 72, 255, 0.2);
+    font-size:1rem;
+    color: #cdaa7d;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ======== Background Circles ======== */
+.background-effects {
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-2;
+    pointer-events:none;
+}
+.circle {
+    position: absolute;
+    border-radius:50%;
+    background: rgba(205, 170, 125, 0.03);
+    border: 1px solid rgba(205, 170, 125, 0.05);
+    animation: float 20s infinite linear;
+}
+@keyframes float {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(-120vh) rotate(360deg); }
+}
+
+@media(max-width:768px){
+    header h1 { font-size:2rem; }
+    .contact-box { padding:20px 15px; }
+    .contact-item { padding:10px; }
+}
+</style>
+</head>
+<body>
+
+<div class="background-effects" id="backgroundEffects"></div>
+
+<div class="container">
+<header>
+    <h1>Mohamed Ali</h1>
+</header>
+
+<div class="contact-box">
+    <h2>تواصل معايا</h2>
+    <div class="contact-item">
+        <i class="fab fa-telegram"></i>
+        <a href="https://t.me/BTJCM" target="_blank">Telegram: @BTJCM</a>
+    </div>
+    <div class="contact-item">
+        <i class="fab fa-instagram"></i>
+        <a href="https://www.instagram.com/moham_ed_ali01" target="_blank">Instagram: moham_ed_ali01</a>
+    </div>
+    <div class="contact-item">
+        <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/201005795787" target="_blank">Whatsapp: +201005795787</a>
+    </div>
+    <div class="contact-item">
+        <i class="fab fa-facebook"></i>
+        <a href="https://www.facebook.com/share/1GQWTJCDGx/" target="_blank">Facebook</a>
+    </div>
+    <div class="contact-item">
+        <i class="fab fa-snapchat"></i>
+        <a href="https://www.snapchat.com/add/x1166349?share_id=tf0ZhiFYsKw&locale=ar-AA" target="_blank">Snapchat</a>
+    </div>
+    <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:slam66123@gmail.com" target="_blank">Google: slam66123@gmail.com</a>
+    </div>
+</div>
+
+<footer>
+    تم تصميم الموقع بواسطة Mohamed Ali<br>
+    جميع الحقوق محفوظة © 2025
+</footer>
+</div>
+
+<script>
+// إنشاء دوائر الخلفية العائمة
+const bgEffects = document.getElementById('backgroundEffects');
+for(let i=0;i<15;i++){
+    const circle = document.createElement('div');
+    const size = Math.random()*150+50;
+    circle.classList.add('circle');
+    circle.style.width = `${size}px`;
+    circle.style.height = `${size}px`;
+    circle.style.left = `${Math.random()*100}%`;
+    circle.style.top = `${Math.random()*100}%`;
+    circle.style.animationDuration = `${Math.random()*25 + 15}s`;
+    bgEffects.appendChild(circle);
+}
+</script>
+
+</body>
+</html>
